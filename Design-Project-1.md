@@ -1,5 +1,5 @@
 ### Deliverable Statement
-
+Our project is aimed towards getting infrastructure build for a client of the Leahy Center, Generator. Generator has a small infrastructure, namely a Unifi gateway/firewall and some switches linked to windows endpoints. Generator is a facility geared towards being a maker space for students and members, and due to this high turnover rate of clients coming in and out, there have been security concerns in the past and present when it comes to infrastructure. Our goal is to build an AD hierarchy and incorporate new hardware into Generator's infrastructure (i.e. domain controller, backup units, backup power, etc.), and to secure it as well beyond endpoint monitoring. 
 ### Objectives
 - Set up meeting with Generator
 - Figure out where funding will come from
