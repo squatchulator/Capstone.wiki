@@ -1,6 +1,6 @@
 # Welcome to my ITS Capstone Wiki!
 
-[[Design Project 1 - Leahy Center Client Infrastructure]]
+[[Design Project 1]]
 
 [[Useful Sources]]
 
