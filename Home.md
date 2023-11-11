@@ -4,6 +4,7 @@ The majority of information regarding this capstone project can be found below. 
 
 ### Project Landing Page
 * [[Design Project 1 ‐ Leahy Center Client Infrastructure]]
+* [[Design Project 2 ‐ Leahy Center Client Infrastructure]]
 
 ### Other Resources
 * [[Useful Sources]]
