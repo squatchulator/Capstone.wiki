@@ -35,4 +35,5 @@ Link to [price plan](https://docs.google.com/spreadsheets/d/1wW1swZmkJ0aCgS6i6Ys
 
 ### Resources Added: 
 * https://www.quora.com/Does-it-requires-license-to-add-users-in-Active-Directory#:~:text=Yes%20it%20requires%20a%20CAL,documents%20to%20a%20file%20share
-* 
+* https://www.microsoft.com/en-us/licensing/product-licensing/client-access-license
+*https://learn.microsoft.com/en-us/answers/questions/328793/do-i-really-need-cal-license-do-active-direcory
