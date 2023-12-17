@@ -1,4 +1,4 @@
-# Welcome to my ITS Capstone Wiki!
+# Welcome to our ITS Capstone Wiki!
 
 The majority of information regarding this capstone project can be found below. In this class, we were tasked with exploring multiple different capstone ideas to potentially pursue, but we have good faith that this project will be fruitful for all involved and will be realistically completable by April/May of 2024.
 
