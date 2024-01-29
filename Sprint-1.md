@@ -9,3 +9,4 @@
 - Cable manage gateway/server rack
 - Create new WiFi network & physically install servers
 ## Discrete Tasks
+- [Sprint 1 Tasks](https://github.com/users/squatchulator/projects/2)
