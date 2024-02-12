@@ -10,7 +10,4 @@ The majority of information regarding this capstone project can be found below. 
 ### Other Resources
 * [[Useful Sources]]
 
-### Project Landing Page (Semester 2)
-* [[1.3 Sprint Report]]
-
 
