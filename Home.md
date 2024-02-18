@@ -9,5 +9,5 @@ The majority of information regarding this capstone project can be found below. 
 * [[Sprint 1]]
 ### Other Resources
 * [[Useful Sources]]
-
+* [[Our Documentation]]
 
