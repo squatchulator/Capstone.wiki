@@ -20,3 +20,4 @@
 - Finalize any remaining software tasks hindering network completeness! 
 - Hopefully, the project's AD script & **Must Have** requirements are finished, and the group can then work on the other objectives that were backburned! 
 
+![image](https://github.com/squatchulator/Capstone/assets/71035380/9765c8b3-12ab-45f5-825d-f3fc2ac617c9)
