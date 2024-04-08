@@ -6,7 +6,7 @@
 ## Objectives for Sprint 4
 - Kickoff Meeting: Start with a clear path to finish the project, evaluate documentation, and outline training plans.
 - Progress Reports: Return to bi-weekly project reports while maintaining weekly Capstone reports.
-- Demonstration: Showcase fully-completed implementation of infrastructure at Generator, including improvements and project overview.
+- Demonstration: Showcase fully completed infrastructure implementation at Generator, including improvements and project overview.
 - Reflection: Provide detailed reflections on challenges and project scale. Ensure strong documentation exist. 
 
 ## What we accomplished this sprint
@@ -15,9 +15,8 @@
 ## Discrete Tasks
 - 2nd to Final or Final report sent to Mason
 - Finalize AD script
-- Finalize installation of hardware
-- Create and employ training for Generator employees
-- Create and employ training for Leahy Center employees
+- finish and employ training/policies for Leahy Center/Generator employees
 - Update and publish build and maintenance documentation
-- Finalize any remaining hardware/software tasks hindering network completeness
+- Finalize any remaining software tasks hindering network completeness! 
+- Hopefully, the project's AD script & **Must Have** requirements are finished, and the group can then work on the other objectives that were backburned! 
 
