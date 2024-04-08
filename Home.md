@@ -7,6 +7,7 @@ The majority of information regarding this capstone project can be found below. 
 * [[Design Project 2 ‐ Leahy Center Client Infrastructure]]
 ### Sprint Deliverables, Objectives, and Tasks
 * [[Sprint 1]]
+* [[Sprint 3]]
 * [[Sprint 4]]
 ### Other Resources
 * [[Useful Sources]]
