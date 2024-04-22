@@ -10,7 +10,7 @@
 - Reflection: Provide detailed reflections on challenges and project scale. Ensure strong documentation exist. 
 
 ## What we accomplished this sprint
-- 
+- This sprint we spent scrambling a bit to wrap up the project and get Generator in a position where things are working and operational in terms of their domain. This has been met with lots of challenges, namely Windows licensing issues and delays on our account deployment but seeing as we are all committed to getting this up and running with ample time before graduation, we are confident we will be able to get Generator in a position they are happy with. We got workstations licensed to 10 Pro, installed both DC's over at Generator and established redundancy and working domain, and implemented Generator's new networks as well. We also have an acceptable use policy that is nearing completion by the end of the capstone period.
 
 ## Discrete Tasks
 - 2nd to Final or Final report sent to Mason
