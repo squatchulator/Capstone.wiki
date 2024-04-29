@@ -2,5 +2,5 @@
 
 ### Topics:
 * [[Server Setup & Windows Install]]
-* [[Windows Configuration]]
+* [[Generator Staff Instructions]]
 * [[Active Directory Configuration]]
